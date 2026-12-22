@@ -1,0 +1,39 @@
+{
+  "name": "darkgap",
+  "version": "0.1.0",
+  "description": "Finds what your dark theme forgot: missing CSS variables, hard-coded light backgrounds, Tailwind classes without dark:, two theme switches out of sync.",
+  "type": "module",
+  "bin": {
+    "darkgap": "bin/darkgap.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "dark-mode",
+    "dark-theme",
+    "css",
+    "css-variables",
+    "tailwindcss",
+    "color-scheme",
+    "linter",
+    "accessibility",
+    "ci",
+    "cli",
+    "ai"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/darkgap.git"
+  }
+}
