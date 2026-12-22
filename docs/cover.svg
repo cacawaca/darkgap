@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 532" width="1200" height="532" role="img" aria-label="darkgap: What your dark theme forgot">
+<clipPath id="c"><rect width="1200" height="532" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="532" fill="#15181B"/>
+<rect width="1200" height="196" fill="#F0785A"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">darkgap</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">What your dark theme forgot</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Design</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#F0785A">$</tspan><tspan fill="#fff"> npx github:cacawaca/darkgap src</tspan></text>
+<text x="48" y="273" xml:space="preserve">src/Card.tsx</text>
+<text x="48" y="300" xml:space="preserve">     2  tailwind      text-zinc-900 has no dark:text-... next to it</text>
+<text x="48" y="327" xml:space="preserve">     2  tailwind      hover:bg-zinc-50 has no dark:hover:bg-... next to it</text>
+<text x="48" y="354" xml:space="preserve">     5  tailwind      border-gray-200 has no dark:border-... next to it</text>
+<text x="48" y="381" xml:space="preserve"></text>
+<text x="48" y="408" xml:space="preserve">src/page.css</text>
+<text x="48" y="435" xml:space="preserve">     1  hard-coded    .panel has a fixed background that stays light (#ffffff)</text>
+<text x="48" y="462" xml:space="preserve">     2  hard-coded    .note has a fixed text colour: #333333 on the dark background #0f1115 is …</text>
+<text x="48" y="489" xml:space="preserve">     5  hard-coded    .tip has a fixed text colour: #1f2937 on the dark background #0f1115 is 1…</text>
+</g>
+<rect y="472" width="1200" height="60" fill="url(#f)"/><defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#15181B" stop-opacity="0"/><stop offset="1" stop-color="#15181B"/></linearGradient></defs>
+</g>
+</svg>
